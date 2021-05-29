@@ -18,6 +18,8 @@ Yo como servidor recibo una imagen desde el cliente.
 
 Yo como servidor reensamblo la imagen recibida.
 
+Yo como servidor guardo la imagen recibida en la carpeta del usuario.
+
 Yo como servidor recibo una solicitud de imagen del cliente.
 
 Yo como servidor busco la imagen en la carpeta que solicita el cliente.
